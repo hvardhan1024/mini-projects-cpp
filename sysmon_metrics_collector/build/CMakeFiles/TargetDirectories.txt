@@ -1,0 +1,11 @@
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/CMakeFiles/edit_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/CMakeFiles/rebuild_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/core/CMakeFiles/core.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/core/CMakeFiles/edit_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/core/CMakeFiles/rebuild_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/collectors/CMakeFiles/collectors.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/collectors/CMakeFiles/edit_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/collectors/CMakeFiles/rebuild_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/src/CMakeFiles/sysmon.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/src/CMakeFiles/edit_cache.dir
+/home/1RV24MC042_harshavardhan_b_r/Desktop/learning/cmake_cpp_/sysmon_metrics_collector/build/src/CMakeFiles/rebuild_cache.dir

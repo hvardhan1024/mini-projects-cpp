@@ -1,0 +1,61 @@
+# ===============================
+# Build artifacts
+# ===============================
+build/
+cmake-build-*/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefile
+compile_commands.json
+
+# ===============================
+# Binaries
+# ===============================
+*.out
+*.exe
+*.app
+*.dll
+*.so
+*.a
+*.lib
+
+# ===============================
+# Object files
+# ===============================
+*.o
+*.obj
+*.lo
+
+# ===============================
+# Debug / profiling
+# ===============================
+*.log
+*.dSYM/
+*.prof
+gmon.out
+vgcore.*
+core
+
+# ===============================
+# IDE / Editor files
+# ===============================
+.vscode/
+.idea/
+*.swp
+*.swo
+*.swn
+*~
+
+# ===============================
+# OS generated
+# ===============================
+.DS_Store
+Thumbs.db
+
+# ===============================
+# Package / install output
+# ===============================
+install/
+dist/
+

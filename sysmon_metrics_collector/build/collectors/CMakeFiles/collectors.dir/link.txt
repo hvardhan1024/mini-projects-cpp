@@ -1,0 +1,2 @@
+/usr/bin/ar qc libcollectors.a CMakeFiles/collectors.dir/cpu.cpp.o CMakeFiles/collectors.dir/memory.cpp.o
+/usr/bin/ranlib libcollectors.a

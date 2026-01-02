@@ -1,0 +1,1 @@
+/usr/bin/c++ CMakeFiles/sysmon.dir/main.cpp.o -o sysmon  ../core/libcore.a ../collectors/libcollectors.a 
